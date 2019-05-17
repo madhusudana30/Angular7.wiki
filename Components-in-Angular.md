@@ -32,6 +32,7 @@ Root Component <app-root>, which will bootstrap when application starts up. <app
 
 * ng generate component yourcomponentname
 
-
+ It generate html,ts,specs.ts,css files
+ specs.ts file for unit test.
 
 
