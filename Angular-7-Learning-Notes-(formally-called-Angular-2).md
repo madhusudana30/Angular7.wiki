@@ -1,4 +1,4 @@
-**Angular JS:**
+**Angular JS in Linux- Centos 7**
 
 Angular 7 vs Angular 2 : both are same but Angular 7 is improved version
 
@@ -16,11 +16,11 @@ https://cli.angular.io/
 * cd my-dream-app
 * ng serve (To bring up development server).
 
+ http://localhost:4200/ to see the new app run
+
 **Install Visual Studio code**
 
-
-
-
+yum install libXScrnSaver
 
 
 
