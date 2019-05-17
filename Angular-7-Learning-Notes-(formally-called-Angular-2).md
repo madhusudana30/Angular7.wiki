@@ -47,5 +47,6 @@ error: Failed dependencies:
 Solution: sudo yum install ./google-chrome-stable_current_x86_64.rpm 
 https://www.cyberciti.biz/faq/howto-install-google-chrome-on-redhat-rhel-fedora-centos-linux/
   
+google-chrome &
 
 
